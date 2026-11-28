@@ -1,6 +1,0 @@
-[
-  {"id": "A", "camera": "2026-05-01T08:05:00+08:00", "prior_kind": "auto", "prior_utc": "2026-05-01T00:15:00.000000Z"},
-  {"id": "B", "camera": "2026-05-01T00:07:00+00:00", "prior_kind": "manual", "prior_utc": "2026-05-01T00:09:00.000000Z"},
-  {"id": "C", "camera": "2026-05-01T00:09:00+00:00", "prior_kind": "", "prior_utc": null},
-  {"id": "D", "camera": "2026-05-01T08:04:00", "prior_kind": "", "prior_utc": null}
-]
